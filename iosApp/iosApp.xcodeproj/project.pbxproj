@@ -1,0 +1,130 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+        /* Begin PBXBuildFile section */
+        B001 /* iOSApp.swift */ = {isa = PBXBuildFile; fileRef = A001; };
+        B002 /* ContentView.swift */ = {isa = PBXBuildFile; fileRef = A002; };
+        /* End PBXBuildFile section */
+
+        /* Begin PBXFileReference section */
+        A001 /* iOSApp.swift */    = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSApp.swift; sourceTree = "<group>"; };
+        A002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+        A003 /* iosApp.app */      = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iosApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        /* End PBXFileReference section */
+
+        /* Begin PBXGroup section */
+        G001 = {
+            isa = PBXGroup;
+            children = (G002, G003);
+            sourceTree = "<group>";
+        };
+        G002 /* iosApp */ = {
+            isa = PBXGroup;
+            children = (A001, A002);
+            path = iosApp;
+            sourceTree = "<group>";
+        };
+        G003 /* Products */ = {
+            isa = PBXGroup;
+            children = (A003);
+            name = Products;
+            sourceTree = "<group>";
+        };
+        /* End PBXGroup section */
+
+        /* Begin PBXNativeTarget section */
+        T001 /* iosApp */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = C001;
+            buildPhases = (PH001, PH002);
+            name = iosApp;
+            productName = iosApp;
+            productReference = A003;
+            productType = "com.apple.product-type.application";
+        };
+        /* End PBXNativeTarget section */
+
+        /* Begin PBXProject section */
+        P001 /* Project */ = {
+            isa = PBXProject;
+            attributes = { LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; };
+            buildConfigurationList = C002;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = G001;
+            productRefGroup = G003;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (T001);
+        };
+        /* End PBXProject section */
+
+        /* Build phases */
+        PH001 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (B001, B002);
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+        PH002 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+
+        /* Build configs */
+        C001 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (C003, C004);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        C002 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (C005, C006);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        C003 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                BUNDLE_IDENTIFIER = "com.veryschool.ios";
+                CURRENT_PROJECT_VERSION = 1;
+                DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
+                INFOPLIST_FILE = iosApp/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                MARKETING_VERSION = "2.1.0";
+                PRODUCT_BUNDLE_IDENTIFIER = "com.veryschool.ios";
+                PRODUCT_NAME = iosApp;
+                SWIFT_EMIT_LOC_STRINGS = YES;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        C004 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                BUNDLE_IDENTIFIER = "com.veryschool.ios";
+                CURRENT_PROJECT_VERSION = 1;
+                INFOPLIST_FILE = iosApp/Info.plist;
+                IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+                MARKETING_VERSION = "2.1.0";
+                PRODUCT_BUNDLE_IDENTIFIER = "com.veryschool.ios";
+                PRODUCT_NAME = iosApp;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+        C005 = { isa = XCBuildConfiguration; buildSettings = {}; name = Debug; };
+        C006 = { isa = XCBuildConfiguration; buildSettings = {}; name = Release; };
+    };
+    rootObject = P001;
+}
